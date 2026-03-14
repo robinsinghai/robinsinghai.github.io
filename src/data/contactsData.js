@@ -1,7 +1,7 @@
 export const contactsData = {
-  email: "themanojbachhal@gmail.com",
-  phone: "+91 9671583632",
-  address: " Palwal, Haryana, 121103",
+  email: "robin.rs1414@gmail.com",
+  phone: "+91-8077159518",
+  address: "Gurgaon, India",
 
   sheetAPI: "",
 };

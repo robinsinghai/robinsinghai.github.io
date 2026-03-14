@@ -1,7 +1,7 @@
 export const socialsData = {
-  github: "https://github.com/Manojbachhal",
+  github: "https://github.com/robinsinghai",
   facebook: "",
-  linkedIn: "https://www.linkedin.com/in/manoj-bachhal",
+  linkedIn: "https://www.linkedin.com/in/robinrs",
   instagram: "",
   codepen: "",
   twitter: "",

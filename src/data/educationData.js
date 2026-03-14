@@ -1,16 +1,16 @@
 export const educationData = [
   {
-    id: 2,
-    institution: "Masai School of Coding",
-    course: "Fullstack Web-Development",
-    startYear: "2022",
-    endYear: "Present",
+    id: 1,
+    institution: "Dr. A. P. J. Abdul Kalam Technical University",
+    course: "MCA",
+    startYear: "2018",
+    endYear: "2021",
   },
   {
     id: 2,
-    institution: "Satya College of Enginnering and Tech",
-    course: "B.tech Civil Enginnering",
-    startYear: "2011",
-    endYear: "2015",
+    institution: "Chaudhary Charan Singh University Meerut",
+    course: "BCA",
+    startYear: "2015",
+    endYear: "2018",
   },
 ];

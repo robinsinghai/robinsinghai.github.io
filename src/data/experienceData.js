@@ -1,9 +1,16 @@
 export const experienceData = [
   {
     id: 1,
-    company: "Dream Reflection Media",
-    jobtitle: "Intern-Web Developer",
-    startYear: "02/2022",
-    endYear: "06/2022",
+    company: "Finagg",
+    jobtitle: "AI/ML Engineer",
+    startYear: "Nov 2025",
+    endYear: "Present",
+  },
+  {
+    id: 2,
+    company: "Bobble AI",
+    jobtitle: "AI Engineer",
+    startYear: "Apr 2024",
+    endYear: "Oct 2025",
   },
 ];

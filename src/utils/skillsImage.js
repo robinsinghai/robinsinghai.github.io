@@ -41,6 +41,10 @@ export const skillsImage = (skill) => {
       return "https://img.icons8.com/fluency/2x/node-js.png";
     case "express js":
       return "https://img.icons8.com/nolan/2x/express-js.png";
+    case "python":
+      return "https://img.icons8.com/color/2x/python.png";
+    case "docker":
+      return "https://img.icons8.com/color/2x/docker.png";
     default:
       break;
   }
